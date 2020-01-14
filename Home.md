@@ -1,0 +1,3 @@
+The Wiki page of a repository is a great place to store your documentation. 
+
+It (as well as the README, Issues, and Pull Requests pages) uses Markdown language to format text. Markdown is not difficult to learn (somewhere between Microsoft Word and LATEX in terms of complexity). [Here is a useful reference sheet to become familiar with the formatting](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
