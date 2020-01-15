@@ -64,6 +64,33 @@ And you're done!
 
 ## Forking a repository
 
+Forking duplicates the code to your Github account. This is preferable over cloning when you plan on uploading your changes to Github.
+
+Let's fork this repository.
+
+1. Navigate to the [repository's online page](https://github.com/jonlym/GithubIntro).
+2. Click on 'Fork'
+![fork1](https://user-images.githubusercontent.com/16866381/72400634-eab92880-3717-11ea-9410-f2ac6ca5e75f.png)
+3. Click the desired account (your personal repository)
+4. Clone the forked repository to your machine.
+
 ## Creating an Issue
+
+Issues are a great way to alert developers of problems, have discussions and keep track of the solutions. Every repository has an issues page.
+
+1. Navigate to the [repository's online page](https://github.com/jonlym/GithubIntro).
+2. Click on the 'Issues' tab.
+
+![issue1](https://user-images.githubusercontent.com/16866381/72401089-15f04780-3719-11ea-9af3-6a1e31ada4d3.png)
+
+3. Click on 'New Issue'
+
+![issue2](https://user-images.githubusercontent.com/16866381/72401299-9dd65180-3719-11ea-9b91-9012291eed0e.png)
+
+4. Use a descriptive title and describe the problem. Some useful things to include are:
+
+- the desired outcome
+- error messages received (or unexpected outcome)
+- pointing out the erroneous lines of code, if possible. 
 
 ## Creating a pull request
