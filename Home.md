@@ -93,4 +93,45 @@ Issues are a great way to alert developers of problems, have discussions and kee
 - error messages received (or unexpected outcome)
 - pointing out the erroneous lines of code, if possible. 
 
+5. Let us look at [``animals.py``](https://github.com/jonlym/GithubIntro/blob/master/animals.py) and find errors in its code.
+
+```python
+class Dog:
+    def init(self, name, favorite_color='gray'):
+        self.name == name
+        self.favorite_color = favorite_color
+        
+    def bark(self):
+        print(('My name is {} and my favorite color is {}. Er... I mean... '
+               'bark bark'.format(name, favorite_color)))
+```
+
+6. Click 'Submit new issue'
+
+## Committing code
+
+You save your changes by committing. You should commit often but in general only when the code successfully runs.
+
+1. After making the desired changes, write a short but descriptive commit message.
+
+![commit1](https://user-images.githubusercontent.com/16866381/72402262-af6d2880-371c-11ea-9300-8decc5120a75.png)
+
+## Pushing code
+
+Committing only saves your progress on the local machine. Pushing uploads your changes to Github.
+
+1. Click on 'Push origin'
+
+![push1](https://user-images.githubusercontent.com/16866381/72402750-222ad380-371e-11ea-8264-dc68b848d936.png)
+
 ## Creating a pull request
+
+1. Navigate to the [repository's online page](https://github.com/jonlym/GithubIntro).
+2. Click 'Pull Requests'
+![pull_request1](https://user-images.githubusercontent.com/16866381/72402982-bb59ea00-371e-11ea-9527-2d71f841c68c.png)
+
+3. Change the branches to the appropriate options (``Master`` <-- ``Your forked repository``)
+![pull_request2](https://user-images.githubusercontent.com/16866381/72402984-beed7100-371e-11ea-934a-f19ed5bb4e68.png)
+
+4. Click 'Create pull request'
+![pull_request3](https://user-images.githubusercontent.com/16866381/72402988-c14fcb00-371e-11ea-9317-cb18064f8b2e.png)
